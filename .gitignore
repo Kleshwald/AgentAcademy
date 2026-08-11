@@ -10,3 +10,10 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Xcode / iOS
+ios/build/
+ios/DerivedData/
+**/xcuserdata/
+*.xcuserstate
+.swiftpm/
